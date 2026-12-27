@@ -8,7 +8,7 @@ Inspired by real problems in enterprise networks, I have chosen to create and se
 <img width="940" height="655" alt="image" src="https://github.com/user-attachments/assets/4970c1e4-0cc9-41e1-978f-a8be954684be" />
 
 ## NMAP SCAN RESULTS (SOURCE GUEST NETWORK VIA DEBIAN LINUX)
-`
+```
 Nmap scan report for CAM01 (10.10.10.11)
 Host is up (0.0020s latency).
 Not shown: 998 closed tcp ports (reset)
@@ -39,8 +39,7 @@ Not shown: 999 closed tcp ports (reset)
 PORT   STATE SERVICE
 22/tcp open  ssh
 MAC Address: 52:54:00:64:9A:A9 (QEMU virtual NIC)
-
-`
+```
 
 
 # Network Topology (Stage 2: VLANs + VLSM + ACL Plans)
