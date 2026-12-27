@@ -47,7 +47,7 @@ MAC Address: 52:54:00:64:9A:A9 (QEMU virtual NIC)
 
 # Network Topology (Stage 3: New Switch added (SW2) to better mimic real enterprise networks)
 <img width="940" height="713" alt="image" src="https://github.com/user-attachments/assets/78ed3489-b467-4a21-b042-62ffaf83040e" />
-### Note: E0/3 to G0/0 now acts as a TRUNK port and G0/1 on iosvl2-0 acts as the access port tagging guest traffic as VLAN 10.
+## Note: E0/3 to G0/0 now acts as a TRUNK port and G0/1 on iosvl2-0 acts as the access port tagging guest traffic as VLAN 10.
 ## NMAP SCAN RESULTS (SOURCE GUEST NETWORK VIA DEBIAN LINUX)
 
 ```
