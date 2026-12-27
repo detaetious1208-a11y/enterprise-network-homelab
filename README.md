@@ -45,7 +45,7 @@ MAC Address: 52:54:00:64:9A:A9 (QEMU virtual NIC)
 # Network Topology (Stage 2: VLANs + VLSM + ACL Plans)
 <img width="940" height="440" alt="image" src="https://github.com/user-attachments/assets/9460d49d-fcf2-479d-a39f-08cfd0f91a58" />
 
-# Network Topology (Stage 3: New Switch added (SW2) to better mimic real enterprise networks)
+# Network Topology (Stage 3: New Switch added (iosvl2-0) to better mimic real enterprise networks)
 <img width="940" height="713" alt="image" src="https://github.com/user-attachments/assets/78ed3489-b467-4a21-b042-62ffaf83040e" />
 
 ### Note: E0/3 to G0/0 now acts as a TRUNK port and G0/1 on iosvl2-0 acts as the access port in VLAN 10.
