@@ -2,7 +2,7 @@
 Configuring and securing an enterprise network using VMware and Cisco CML
 
 # The Brief
-Inspired by real problems in enterprise networks, I have chosen to create and secure a virtual network using VMware and Cisco CML to have access to Cisco Switches and IOS. I initially created a flat /24 network with no security, this enables attackers to easily port scan the network and interact with critical services running on open ports, such as, IP Camera login screens. The network was then subnetted using VLSM and VLANs were implemented alongside ACLs to ensure the 'guest' network where attackers are likely to reside are unable to access critical infrastructure.
+Inspired by real problems in enterprise networks, I have chosen to create and secure a virtual network using VMware and Cisco CML to have access to Cisco Switches and IOS. I initially created a flat /24 network with no security, this enables attackers to easily port scan the network and interact with critical services running on open ports, such as IP Camera login screens. The network was then subnetted using VLSM and VLANs were implemented alongside ACLs to ensure the 'guest' network where attackers are likely to reside is unable to access critical infrastructure.
 
 # Network Topology (Stage 1: Flat Network)
 <img width="940" height="655" alt="image" src="https://github.com/user-attachments/assets/4970c1e4-0cc9-41e1-978f-a8be954684be" />
