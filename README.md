@@ -48,35 +48,35 @@ MAC Address: 52:54:00:64:9A:A9 (QEMU virtual NIC)
 # Network Topology (Stage 3: New Switch added (SW2) to better mimic real enterprise networks)
 <img width="940" height="713" alt="image" src="https://github.com/user-attachments/assets/78ed3489-b467-4a21-b042-62ffaf83040e" />
 
-### Note: E0/3 to G0/0 now acts as a TRUNK port and G0/1 on iosvl2-0 acts as the access port tagging guest traffic as VLAN 10.
+### Note: E0/3 to G0/0 now acts as a TRUNK port and G0/1 on iosvl2-0 acts as the access port in VLAN 10.
 
 ## NMAP SCAN RESULTS (SOURCE GUEST NETWORK VIA DEBIAN LINUX)
 
 ```
 Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-26 22:48 -0500
 Unable to determine any DNS servers. . Falling back to --system-dns. Specify valid servers with --dns-servers
-Nmap scan report for CAM01 10.10.10.129
+Nmap scan report for CAM01 (10.10.10.129)
 Host is up (0.0017s latency).
 
 PORT    STATE    SERVICE
 22/tcp  filtered ssh
 443/tcp filtered https
 
-Nmap scan report for CAM02 10.10.10.130
+Nmap scan report for CAM02 (10.10.10.130)
 Host is up (0.0018s latency).
 
 PORT    STATE    SERVICE
 22/tcp  filtered ssh
 443/tcp filtered https
 
-Nmap scan report for PC01 10.10.10.145
+Nmap scan report for PC01 (10.10.10.145)
 Host is up.
 
 PORT    STATE    SERVICE
 22/tcp  filtered ssh
 443/tcp filtered https
 
-Nmap scan report for PRINTER01 10.10.10.153
+Nmap scan report for PRINTER01 (10.10.10.153)
 Host is up (0.0026s latency).
 
 PORT    STATE    SERVICE
@@ -86,6 +86,7 @@ PORT    STATE    SERVICE
 Nmap done: 4 IP addresses (4 hosts up) scanned in 1.28 seconds
 ```
 ### Note: As seen in the Stage 2 plan I outlined that the PRINTER01 device should have its Port 22 inaccessible from GUEST VLAN 10 but still have its IP accessible for regular use.
+### Note: Host names here have been added by hand for clarity, and I forgot to run netcat on 443 so its state is shown as closed whereas in the real world this would be open/filtered in order for admins to access its Web UI panel
 ```
 ┌──(kali㉿kali)-[~]
 └─$ ping -c 3 10.10.10.153
