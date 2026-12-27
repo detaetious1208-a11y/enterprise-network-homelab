@@ -83,7 +83,7 @@ PORT    STATE    SERVICE
 
 Nmap done: 4 IP addresses (4 hosts up) scanned in 1.28 seconds
 ```
-### Note: As seen in the Stage 2 plan I outlined that the PRINTER01 device should have its Port 22 inaccessible from GUEST VLAN 10 but still be accessible for regular use.
+### Note: As seen in the Stage 2 plan I outlined that the PRINTER01 device should have its Port 22 inaccessible from GUEST VLAN 10 but still have its IP accessible for regular use.
 ```
 ┌──(kali㉿kali)-[~]
 └─$ ping -c 3 10.10.10.153
