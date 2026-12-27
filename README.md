@@ -83,7 +83,8 @@ PORT    STATE    SERVICE
 
 Nmap done: 4 IP addresses (4 hosts up) scanned in 1.28 seconds
 ```
-###Note: As seen in the Stage 2 plan I outlined that the PRINTER01 device should have its Port 22 inaccessible from GUEST VLAN 10 but still be accessible for regular use.
+### Note: As seen in the Stage 2 plan I outlined that the PRINTER01 device should have its Port 22 inaccessible from GUEST VLAN 10 but still be accessible for regular use.
+```
 ┌──(kali㉿kali)-[~]
 └─$ ping -c 3 10.10.10.153
 PING 10.10.10.153 (10.10.10.153) 56(84) bytes of data.
@@ -94,8 +95,9 @@ PING 10.10.10.153 (10.10.10.153) 56(84) bytes of data.
 --- 10.10.10.153 ping statistics ---
 3 packets transmitted, 3 received, 0% packet loss, time 2003ms
 rtt min/avg/max/mdev = 1.885/2.064/2.287/0.166 ms
-
-###Note: CAMS and ADMIN are still inaccessible with this configuration which is exactly to plan!
+```
+### Note: CAMS and ADMIN are still inaccessible with this configuration which is exactly to plan!
+```
 ┌──(kali㉿kali)-[~]
 └─$ ping -c 3 10.10.10.129
 PING 10.10.10.129 (10.10.10.129) 56(84) bytes of data.
@@ -105,3 +107,8 @@ From 10.10.10.126 icmp_seq=3 Packet filtered
 
 --- 10.10.10.129 ping statistics ---
 3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2003ms
+```
+# Additional Images of Cisco SW1 IOS Config
+<img width="940" height="381" alt="image" src="https://github.com/user-attachments/assets/d7d7ac69-80f1-405a-be34-c351a7a68185" />
+
+<img width="938" height="483" alt="image" src="https://github.com/user-attachments/assets/72a5aa23-05bf-4051-997e-c6b3eb3f5a8a" />
